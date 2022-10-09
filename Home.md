@@ -4,8 +4,7 @@ We'll put various pieces of documentation here. For now, we've created some simp
 
 Bemorehuman is made up of two fundamental parts: a model building part and a runtime part. See the pictures below for an overview of how the pieces fit together.
 
-
-![Model Building-1](https://user-images.githubusercontent.com/27613537/194741924-82fdac80-1b4a-4bb2-9e9b-8432e978b5de.png)
+![Model Building-1](https://user-images.githubusercontent.com/27613537/194781414-c344d50c-151e-403f-9158-3159000d1dc1.png)
 
 ![Runtime-1](https://user-images.githubusercontent.com/27613537/194741929-d1affab1-2689-4de5-9e71-b7bf655bc304.png)
 
