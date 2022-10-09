@@ -10,7 +10,7 @@ Bemorehuman is made up of two fundamental parts: a model building part and a run
 
 And in Chinese:
 
-![Model Building (Chinese)-1](https://user-images.githubusercontent.com/27613537/194741945-8242e861-449d-4d6f-9ea9-debab10c5052.png)
+![Model Building (Chinese)-1](https://user-images.githubusercontent.com/27613537/194781480-449d7da3-b135-4970-b8b8-55b11976256a.png)
 
 ![Runtime (Chinese)-1](https://user-images.githubusercontent.com/27613537/194741950-2c166232-4d7c-4b3a-a081-03ef6f6fb364.png)
 
